@@ -9,7 +9,7 @@ export function Slideshow({ slides }: { slides: Slide[] }) {
 
   return (
     <section className="hero-slideshow" aria-label="Thông báo">
-      <img src={slide.src} alt={slide.alt} />
+      <img src={slide.src} alt={slide.alt} width={1024} height={576} />
     </section>
   );
 }
