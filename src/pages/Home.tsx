@@ -118,7 +118,10 @@ export function Home() {
     <>
       <Seo title={home?.title || company.name} description={home?.description} />
       <Slideshow
-        slides={[{ src: "/slides/tet-2027.jpg", alt: "Thông báo lịch nghỉ Tết Dương lịch 2027" }]}
+        slides={[
+          { src: "/slides/tet-2027.jpg", alt: "Thông báo lịch nghỉ Tết Dương lịch 2027" },
+          { src: "/slides/khuyen-mai-2027.jpg", alt: "Khuyến mãi đầu năm 2027 Thang máy Công Phúc" },
+        ]}
       />
 
       <section className="about-home">
